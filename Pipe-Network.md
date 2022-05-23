@@ -10,9 +10,9 @@ The networks work with a custom container-based value system, with each structur
 <TeleCore.NetworkDef>
 	<defName>YourNetworkDef</defName>
         <!-- Defines a the Network Controller, if not empty, this structure will be necessary for the Network to operate. -->
-	<controllerDef>TiberiumNetworkController</controllerDef>
+	<controllerDef></controllerDef>
 	<!-- Defines a the main piping structure for this Network. -->
-        <transmitterDef>TiberiumPipe</transmitterDef>
+        <transmitterDef></transmitterDef>
         <!-- Allows you to set a custom portable container def, for all NetworkContainers with "leaveContainer" set to true. -->
         <portableContainerDef></portableContainerDef>
         <!-- Custom GraphicData for all pipes in the network -->
