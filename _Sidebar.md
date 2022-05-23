@@ -1,3 +1,3 @@
 TeleCore
 
-Home
+[Home](https://github.com/RealTelefonmast/TeleCore/wiki/Introduction)
