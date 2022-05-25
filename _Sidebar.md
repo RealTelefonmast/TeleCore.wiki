@@ -2,7 +2,7 @@ TeleCore
 
 [Home](https://github.com/RealTelefonmast/TeleCore/wiki/Introduction)
 
-# Animation Tool
+### Animation Tool
 * [Purpose]()
 * [Windows]()
 * [Saving & Loading]()
