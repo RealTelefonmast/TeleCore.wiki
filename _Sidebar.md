@@ -8,7 +8,12 @@ TeleCore
 * [Saving & Loading]()
 * [Animation Comp]()
 
-# FX Comp
+## FX Comp
 * [Basics]()
 * [CompFX_Properties]()
 * [IFXObject]()
+
+# Pipe Network
+* [Basic Setup]
+* [NetworkValueDef]
+* [CompProperties_NetworkStructure]
