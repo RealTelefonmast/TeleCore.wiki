@@ -1,6 +1,6 @@
 [Home](https://github.com/RealTelefonmast/TeleCore/wiki/Introduction)
 
-### Animation Tool
+## Animation Tool
 * [Purpose]()
 * [Windows]()
 * [Saving & Loading]()
@@ -11,7 +11,7 @@
 * [CompFX_Properties]()
 * [IFXObject]()
 
-# Pipe Network
+## Pipe Network
 * [Basic Setup]()
 * [NetworkValueDef]()
 * [CompProperties_NetworkStructure]()
