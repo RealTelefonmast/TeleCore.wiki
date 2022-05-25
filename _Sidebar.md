@@ -14,6 +14,6 @@ TeleCore
 * [IFXObject]()
 
 # Pipe Network
-* [Basic Setup]
-* [NetworkValueDef]
-* [CompProperties_NetworkStructure]
+* [Basic Setup]()
+* [NetworkValueDef]()
+* [CompProperties_NetworkStructure]()
