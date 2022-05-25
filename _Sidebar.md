@@ -2,13 +2,13 @@ TeleCore
 
 [Home](https://github.com/RealTelefonmast/TeleCore/wiki/Introduction)
 
-Animation Tool
+# Animation Tool
 * [Purpose]()
 * [Windows]()
 * [Saving & Loading]()
 * [Animation Comp]()
 
-FX Comp
+# FX Comp
 * [Basics]()
 * [CompFX_Properties]()
 * [IFXObject]()
