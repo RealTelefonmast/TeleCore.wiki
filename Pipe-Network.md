@@ -26,7 +26,7 @@ Is a `TeleCore.NetworkDef` xml. It informs the framework building roles within t
     <transmitterDef></transmitterDef>
 
 
-    <!-- If set, uses the default container graphics with the provided
+    <!-- If set, uses the default container graphics with the provided label.
        [Optional] -->
     <containerLabel></containerLabel>
 
