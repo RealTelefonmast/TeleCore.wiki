@@ -49,7 +49,7 @@ Is a `TeleCore.NetworkDef` xml. It informs the framework building roles within t
 Defined in NetworkDef's `controllerDef`. Usually a child of [Tele_StationBase](https://github.com/RealTelefonmast/TeleCore/blob/0015fef67990afee7b8f4dbc98bfdea095b1eb5f/Defs/Buildings/Building_Bases.xml#L33). But, can be a custom ThingDef as well.
 
 ##### CompProperties NetworkStructure
-Controllers need to have a `CompProperters_NetworkStructure` set in their `<networks` list to define a structure for the network. Multiple network structures may be defined, which allows the controller to take part in multiple pipe networks.
+Controllers need to have a `CompProperties_NetworkStructure` set in their `networks` list to define a structure for the network. Multiple network structures may be defined, which allows the controller to take part in multiple pipe networks.
 
 A patterns may also be set to define cells other transmitters may connect to. Just in In case you want your piping to be unique for a structure.
 
